@@ -1,0 +1,31 @@
+# Leptozan Independent Guide
+
+> Independent, affiliate-funded site for US readers about Leptozan, a daily mineral supplement for metabolism wellness. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- 60 capsules per bottle; official directions say 2 capsules daily with water.
+- The vendor states vegan, gluten-free, stimulant-free; no allergen list.
+- Available only online from the official website; ships mainly by UPS.
+- Refund requests within 90 days of shipping; all bottles must be returned.
+- No clinical trial of the finished product was found.
+- The homepage and the order page list different ingredients.
+- Label lines (per serving): Ionic Magnesium; Ionic Potassium; Ionic Zinc; Ionic Chromium; Ionic Selenium; Natural Calcium & Chloride
+- Prices per order page: 2 Bottles $79/bottle, total $158 ($9.95 shipping), 6 Bottles $49/bottle, total $294 (FREE shipping, per the vendor), 3 Bottles $69/bottle, total $207 (FREE shipping, per the vendor)
+- Seller guarantee: 90 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://leptozan-us.vercel.app/): overview and product information
+- [Benefits](https://leptozan-us.vercel.app/#benefits)
+- [How It Works](https://leptozan-us.vercel.app/#how-it-works)
+- [Ingredients](https://leptozan-us.vercel.app/#ingredients)
+- [Comparison](https://leptozan-us.vercel.app/#comparison)
+- [Pricing](https://leptozan-us.vercel.app/#pricing)
+- [FAQ](https://leptozan-us.vercel.app/#faqs)
+- [Sources](https://leptozan-us.vercel.app/#sources): educational resources
+- [Privacy Policy](https://leptozan-us.vercel.app/privacy-policy/)
+- [Terms of Use](https://leptozan-us.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://leptozan-us.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://leptozan-us.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://leptozan-us.vercel.app/shipping-policy/)
+- [Refund Policy](https://leptozan-us.vercel.app/refund-policy/)
